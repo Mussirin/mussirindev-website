@@ -1,1 +1,6 @@
 google.com, pub-6368767679964799, DIRECT, f08c47fec0942fa0
+acd.op.hicloud.com,2094547184317148416,DIRECT
+adx-dre.op.hicloud.com,2094547184317148416,DIRECT
+adx-drru.op.hicloud.com,2094547184317148416,DIRECT
+adx-dra.op.hicloud.com,2094547184317148416,DIRECT
+adx-drru.op.dbankcloud.ru,2094547184317148416,DIRECT
